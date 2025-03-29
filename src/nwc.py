@@ -95,7 +95,7 @@ def list_nwc_uris(plugin: Plugin):
 
         data = {
             "url": nwc.url,
-            "pubkey": nwc.pubkey,
+            "pubkey": plugin.pubkey,
             "expiry_unix": nwc.expiry_unix,
             "remaining_budget_msat": remaining_budget_msat
         }
