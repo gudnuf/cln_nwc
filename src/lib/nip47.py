@@ -63,7 +63,7 @@ class NIP47URI:
                 expiry_unix=expiry_unix,
                 # TODO: figure out how to not have to pass relay and wallet pubkey for this
                 relay_url="wss://relay.getalby.com/v1",
-                wallet_pubkey="placeholder"
+                wallet_pubkey=plugin.pubkey
             ))
         return None
 
@@ -90,7 +90,7 @@ class NIP47URI:
                 spent_msat=Millisatoshi(spent_msat),
                 expiry_unix=expiry_unix,
                 relay_url="wss://relay.getalby.com/v1",
-                wallet_pubkey="placeholder"
+                wallet_pubkey=plugin.pubkey
             ))
             connections.append(connection)
 
